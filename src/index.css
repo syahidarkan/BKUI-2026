@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #111111;
+  --color-ink-2: #333333;
+  --color-ink-3: #666666;
+  --color-ink-4: #999999;
+
+  --color-paper: #ffffff;
+  --color-paper-2: #f5f4f2;
+  --color-paper-3: #edebe8;
+
+  --color-accent: #9e4484;
+  --color-accent-2: #a64e74;
+  --color-accent-3: #ac576c;
+  --color-accent-4: #ab566a;
+
+  --color-dark: #111111;
+  --color-dark-2: #1a1818;
+}
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #111111;
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f5f4f2;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #9e4484;
+    border-radius: 8px;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+
+  .accent-line {
+    display: block;
+    width: 36px;
+    height: 3px;
+    background-color: #9e4484;
+  }
+
+  .section-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #9e4484;
+  }
+
+  .btn-accent {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 30px;
+    background-color: #9e4484;
+    color: #ffffff;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    font-size: 0.875rem;
+    letter-spacing: 0.025em;
+    border: 2px solid #9e4484;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.18s, color 0.18s;
+    text-decoration: none;
+  }
+
+  .btn-accent:hover {
+    background-color: transparent;
+    color: #9e4484;
+  }
+
+  .btn-outline-ink {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 30px;
+    background-color: transparent;
+    color: #111111;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    font-size: 0.875rem;
+    letter-spacing: 0.025em;
+    border: 2px solid #111111;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.18s, color 0.18s;
+    text-decoration: none;
+  }
+
+  .btn-outline-ink:hover {
+    background-color: #111111;
+    color: #ffffff;
+  }
+
+  .btn-white {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 30px;
+    background-color: #ffffff;
+    color: #111111;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    font-size: 0.875rem;
+    letter-spacing: 0.025em;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.18s, color 0.18s;
+    text-decoration: none;
+  }
+
+  .btn-white:hover {
+    background-color: transparent;
+    color: #ffffff;
+  }
+
+  .btn-outline-white {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 30px;
+    background-color: transparent;
+    color: #ffffff;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    font-size: 0.875rem;
+    letter-spacing: 0.025em;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.18s, background-color 0.18s;
+    text-decoration: none;
+  }
+
+  .btn-outline-white:hover {
+    border-color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+}
